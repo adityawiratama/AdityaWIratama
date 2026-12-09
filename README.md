@@ -12,6 +12,12 @@
   <a href="https://instagram.com/ditz.wr"><img src="https://img.shields.io/badge/Instagram-0e75b6?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/github/followers/adityawiratama?style=flat-square&logo=github&color=0e75b6&labelColor=0f172a" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/adityawiratama?style=flat-square&logo=github&color=0e75b6&labelColor=0f172a" alt="Stars" />
+  <img src="https://img.shields.io/github/created-at/adityawiratama?style=flat-square&label=joined&color=0e75b6&labelColor=0f172a" alt="Joined" />
+</p>
+
 <br />
 
 ## About
@@ -133,7 +139,7 @@ Project lainnya ada di [Repositories](https://github.com/adityawiratama?tab=repo
       <img src="https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       <img src="https://img.shields.io/badge/Firebase-334155?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
-      <img src="https://img.shields.io/badge/PocketBase-334155?style=flat-square&logo=pocketbase&logoColor=white" alt="PocketBase" />
+      <img src="https://img.shields.io/badge/PocketBase-334155?style=flat-square" alt="PocketBase" />
     </td>
   </tr>
   <tr>
@@ -156,7 +162,7 @@ Project lainnya ada di [Repositories](https://github.com/adityawiratama?tab=repo
       <img src="https://img.shields.io/badge/Vercel-334155?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
       <img src="https://img.shields.io/badge/Railway-334155?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
       <img src="https://img.shields.io/badge/Hostinger-334155?style=flat-square&logo=hostinger&logoColor=white" alt="Hostinger" />
-      <img src="https://img.shields.io/badge/PM2-334155?style=flat-square&logo=pm2&logoColor=white" alt="PM2" />
+      <img src="https://img.shields.io/badge/PM2-334155?style=flat-square" alt="PM2" />
     </td>
   </tr>
   <tr>
@@ -168,15 +174,6 @@ Project lainnya ada di [Repositories](https://github.com/adityawiratama?tab=repo
     </td>
   </tr>
 </table>
-
-<br />
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adityawiratama&show_icons=true&hide_border=true&bg_color=0f172a&title_color=0e75b6&icon_color=0e75b6&text_color=e2e8f0" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityawiratama&layout=compact&hide_border=true&bg_color=0f172a&title_color=0e75b6&text_color=e2e8f0" alt="Top Languages" />
-</p>
 
 <br />
 
